@@ -1,0 +1,447 @@
+- generic [ref=f15e2]:
+  - link [ref=f15e5] [cursor=pointer]:
+    - /url: https://atnndesign.myflodesk.com/waitlist
+    - paragraph [ref=f15e6]: NOW BOOKING FOR AUGUST & SEPTEMBER
+  - generic [ref=f15e9]:
+    - link [ref=f15e10] [cursor=pointer]:
+      - /url: /
+    - generic [ref=f15e22]:
+      - link "Services ↓" [ref=f15e24] [cursor=pointer]:
+        - /url: "#"
+      - link "PORTFOLIO 📓" [ref=f15e25] [cursor=pointer]:
+        - /url: /portfolio
+      - link "RESOURCES 🥣 ↓" [ref=f15e27] [cursor=pointer]:
+        - /url: "#"
+      - link "ABOUT 💌" [ref=f15e28] [cursor=pointer]:
+        - /url: /about
+    - link "BOOK YOUR PROJECT 🗓️ →" [ref=f15e30] [cursor=pointer]:
+      - /url: /inquire
+      - generic [ref=f15e31]: BOOK YOUR PROJECT 🗓️
+      - generic [ref=f15e32]: →
+  - generic [ref=f15e35]:
+    - generic [ref=f15e37]:
+      - heading "Your Friendly Neighborhood B|" [level=1] [ref=f15e39]
+      - generic [ref=f15e41]: Where Creative Brands Play
+      - link "Book your project 🧃 →" [ref=f15e43] [cursor=pointer]:
+        - /url: /inquire
+        - generic [ref=f15e44]: Book your project 🧃
+        - generic [ref=f15e45]: →
+    - generic [ref=f15e49]:
+      - img "Woman with long dark wavy hair wearing a white crop top with red text and blue jeans, holding a laptop and a black notebook with photo stickers." [ref=f15e50]
+      - generic [ref=f15e51]: Hi, I'm Alyssa!
+  - img "Horizontal border pattern of alternating orange and pale pink squares creating a checkered design." [ref=f15e53]
+  - generic [ref=f15e56]:
+    - generic [ref=f15e57]:
+      - heading "A playful design studio—" [level=2] [ref=f15e59]
+      - heading "with serious expertise" [level=2] [ref=f15e61]: withserious expertise
+    - generic [ref=f15e63]:
+      - heading "Welcome to Your Brand's Playground" [level=2] [ref=f15e64]: Welcome toYour Brand's Playground
+      - heading "(aka, ATNN DESIGN)" [level=3] [ref=f15e65]
+      - heading "—a full-service, WOC-owned design studio helping founders build their brands and have a good time doing it; because brands are built better when you're having fun!" [level=3] [ref=f15e66]
+      - link "EXPLORE SERVICES 🖍️ →" [ref=f15e68] [cursor=pointer]:
+        - /url: /services
+        - generic [ref=f15e69]: EXPLORE SERVICES 🖍️
+        - generic [ref=f15e70]: →
+  - generic [ref=f15e73]:
+    - generic [ref=f15e74]:
+      - img "Founder Alyssa Nguyen holding laptop and smiling to the side" [ref=f15e77]
+      - generic [ref=f15e78]:
+        - generic [ref=f15e79]: 🍵 Matcha-lover
+        - generic [ref=f15e80]: 🍒 Design rule-breaker
+        - generic [ref=f15e81]: 🤭 (Oh, and founder of ATNN Design)
+    - generic [ref=f15e83]:
+      - generic [ref=f15e84]: Oh Hey, I'm Alyssa!
+      - heading "Designing playful brands for marginalized founders since 2019" [level=2] [ref=f15e85]
+      - paragraph [ref=f15e86]: "As a self-taught designer, I learned early that the secret to building memorable, unique brands isn’t about playing it safe or by the rules—it’s about playing, period! My design philosophy and approach to brand-building is \"why make things so serious?\" Because this is supposed to be fun!That's why I started ATNN Design: a playful, unapologetically diverse space where marginalized founders can show up fully, build brands worth obsessing over, and have fun doing it (aka, your brand's creative playground!)I'm here to bring your vision to life, with processes that reduce the stress, awareness that respects your story, and a creative touch that *just gets it*."
+      - link "Get to know me 🍵 →" [ref=f15e88] [cursor=pointer]:
+        - /url: /about
+        - generic [ref=f15e89]: Get to know me 🍵
+        - generic [ref=f15e90]: →
+  - heading "My Clients Launched—The Internet Noticed 👀" [level=2] [ref=f15e94]
+  - generic [ref=f15e96]:
+    - generic [ref=f15e97]: Not to name-drop, but you can find my clients in
+    - generic:
+      - generic:
+        - img "Sephora text logo in brown uppercase letters."
+        - img "Urban Outfitters"
+        - img "Nordstrom brand name in stylized brown uppercase letters."
+        - img "Saks Fifth Avenue logo in cursive script."
+        - img "REvolve brand name in uppercase brown letters on transparent background."
+        - img "Anthropologie brand name in brown serif uppercase letters."
+      - generic:
+        - img "Sephora text logo in brown uppercase letters."
+        - img "Urban Outfitters"
+        - img "Nordstrom brand name in stylized brown uppercase letters."
+        - img "Saks Fifth Avenue logo in cursive script."
+        - img "REvolve brand name in uppercase brown letters on transparent background."
+        - img "Anthropologie brand name in brown serif uppercase letters."
+      - generic:
+        - img "Sephora text logo in brown uppercase letters."
+        - img "Urban Outfitters"
+        - img "Nordstrom brand name in stylized brown uppercase letters."
+        - img "Saks Fifth Avenue logo in cursive script."
+        - img "REvolve brand name in uppercase brown letters on transparent background."
+        - img "Anthropologie brand name in brown serif uppercase letters."
+      - generic:
+        - img "Sephora text logo in brown uppercase letters."
+        - img "Urban Outfitters"
+        - img "Nordstrom brand name in stylized brown uppercase letters."
+        - img "Saks Fifth Avenue logo in cursive script."
+        - img "REvolve brand name in uppercase brown letters on transparent background."
+        - img "Anthropologie brand name in brown serif uppercase letters."
+  - generic [ref=f15e101]:
+    - generic [ref=f15e102]: Me + My Work Have Been Featured In 🤭
+    - generic:
+      - generic:
+        - img "Adobe"
+        - img "Business Insider logo."
+        - img "Vogue brand logo in elegant serif font."
+        - img "The word ELLE in uppercase serif font with a maroon background."
+        - img "Cosmopolitan text logo in bold, uppercase letters."
+      - generic:
+        - img "Adobe"
+        - img "Business Insider logo."
+        - img "Vogue brand logo in elegant serif font."
+        - img "The word ELLE in uppercase serif font with a maroon background."
+        - img "Cosmopolitan text logo in bold, uppercase letters."
+      - generic:
+        - img "Adobe"
+        - img "Business Insider logo."
+        - img "Vogue brand logo in elegant serif font."
+        - img "The word ELLE in uppercase serif font with a maroon background."
+        - img "Cosmopolitan text logo in bold, uppercase letters."
+      - generic:
+        - img "Adobe"
+        - img "Business Insider logo."
+        - img "Vogue brand logo in elegant serif font."
+        - img "The word ELLE in uppercase serif font with a maroon background."
+        - img "Cosmopolitan text logo in bold, uppercase letters."
+  - generic [ref=f15e107]:
+    - generic [ref=f15e109]:
+      - generic [ref=f15e110]: The Services 🖍️
+      - heading "Building a brand has never been easier, faster, or more fun—until now." [level=2] [ref=f15e111]
+    - generic [ref=f15e112]:
+      - generic [ref=f15e113]:
+        - generic [ref=f15e114]: 🧃
+        - generic [ref=f15e115]: The most popular — 5 days
+        - heading "Branding" [level=3] [ref=f15e118]
+        - generic [ref=f15e119]: The Brand in a Week
+        - link "I need this →" [ref=f15e122] [cursor=pointer]:
+          - /url: /branding
+          - generic [ref=f15e123]: I need this
+          - generic [ref=f15e124]: →
+      - generic [ref=f15e125]:
+        - generic [ref=f15e126]: 🤠
+        - generic [ref=f15e127]: The BUNDLE — 4 weeks
+        - heading "Brand, Web, Collateral Bundle" [level=3] [ref=f15e130]
+        - generic [ref=f15e131]: The Brand Takeover
+        - link "take a look →" [ref=f15e134] [cursor=pointer]:
+          - /url: /brand-takeover
+          - generic [ref=f15e135]: take a look
+          - generic [ref=f15e136]: →
+      - generic [ref=f15e137]:
+        - generic [ref=f15e138]: 🛝
+        - heading "VIP Day" [level=3] [ref=f15e139]
+        - generic [ref=f15e140]: The VIP day — 6 hrs
+        - generic [ref=f15e143]: The Design Play Day
+        - link "Let's play →" [ref=f15e146] [cursor=pointer]:
+          - /url: /design-day
+          - generic [ref=f15e147]: Let's play
+          - generic [ref=f15e148]: →
+    - generic [ref=f15e149]:
+      - heading "Project Availability Tracker 🗓️" [level=2] [ref=f15e151]
+      - generic [ref=f15e152]:
+        - generic [ref=f15e153]: "Spots left:"
+        - generic [ref=f15e155]:
+          - generic [ref=f15e156]: (1) AUGUST
+          - generic [ref=f15e157]: (2) SEPTEMBER
+          - generic [ref=f15e158]: (2) OCTOBER
+  - 'heading "Warning: Reading May Cause Immediate Booking 🚨" [level=2] [ref=f15e162]'
+  - generic [ref=f15e163]:
+    - img "Horizontal alternating vertical stripes in pink and dark brown colors." [ref=f15e165]
+    - list [ref=f15e167]:
+      - group "1 / 3" [ref=f15e168]:
+        - generic [ref=f15e169]:
+          - heading "“ATNN Design is teeming with talent and creativity that made me feel like my baby (my business) was in safe hands (and was!)”" [level=2] [ref=f15e171]
+          - generic [ref=f15e172]: —Karina, Saturn Skin
+      - group "2 / 3" [ref=f15e173]:
+        - generic [ref=f15e174]:
+          - heading "“You took all our ideas and created a beautiful brand that we're proud to share it with our customers!”" [level=2] [ref=f15e176]
+          - generic [ref=f15e177]: —Ana, Wild Stems
+      - group "3 / 3" [ref=f15e178]:
+        - generic [ref=f15e179]:
+          - heading "“Not only did she capture the vision I had for our brand, but she actually elevated every aspect for what I had envisioned.”" [level=2] [ref=f15e181]
+          - generic [ref=f15e182]: —Gabrielle, The Firm
+    - generic [ref=f15e183]:
+      - button "Previous slide" [ref=f15e184] [cursor=pointer]
+      - button "Next slide" [ref=f15e187] [cursor=pointer]
+    - img "Horizontal alternating vertical stripes in pink and dark brown colors." [ref=f15e191]
+  - generic [ref=f15e193]:
+    - generic [ref=f15e194]:
+      - generic [ref=f15e196]:
+        - generic [ref=f15e197]: ATNN PROJECTS I’VE BEEN CRUSHING ON 🔥
+        - heading "This could be your brand, but you’re playing 👀" [level=2] [ref=f15e198]
+      - link "Browse portfolio 📓 →" [ref=f15e200] [cursor=pointer]:
+        - /url: /portfolio
+        - generic [ref=f15e201]: Browse portfolio 📓
+        - generic [ref=f15e202]: →
+    - list [ref=f15e204]:
+      - group "1 / 7" [ref=f15e205]:
+        - link "Natalie Brunswick Therapist & Educator Brand Package 🧃 🧃 Design Play Day 🛝 🛝" [ref=f15e206] [cursor=pointer]:
+          - /url: /work/natalie-brunswick
+          - generic [ref=f15e207]:
+            - heading "Natalie Brunswick" [level=3] [ref=f15e208]
+            - heading "Therapist & Educator" [level=4] [ref=f15e209]
+          - generic [ref=f15e210]:
+            - generic [ref=f15e211]:
+              - generic [ref=f15e212]: Brand Package 🧃
+              - generic [ref=f15e213]: 🧃
+            - generic [ref=f15e214]:
+              - generic [ref=f15e215]: Design Play Day 🛝
+              - generic [ref=f15e216]: 🛝
+      - group "2 / 7" [ref=f15e217]:
+        - link "Saturn Skin Men's Skincare Brand Takeover 🤠 🤠 Design Play Day 🛝 🛝" [ref=f15e218] [cursor=pointer]:
+          - /url: /work/saturn-skin
+          - generic [ref=f15e219]:
+            - heading "Saturn Skin" [level=3] [ref=f15e220]
+            - heading "Men's Skincare" [level=4] [ref=f15e221]
+          - generic [ref=f15e222]:
+            - generic [ref=f15e223]:
+              - generic [ref=f15e224]: Brand Takeover 🤠
+              - generic [ref=f15e225]: 🤠
+            - generic [ref=f15e226]:
+              - generic [ref=f15e227]: Design Play Day 🛝
+              - generic [ref=f15e228]: 🛝
+      - group "3 / 7" [ref=f15e229]:
+        - link "Samantha Fackler Business Coach & Strategist Brand Takeover 🤠 🤠 Design Play Day 🛝 🛝" [ref=f15e230] [cursor=pointer]:
+          - /url: work/samantha-fackler/
+          - generic [ref=f15e231]:
+            - heading "Samantha Fackler" [level=3] [ref=f15e232]
+            - heading "Business Coach & Strategist" [level=4] [ref=f15e233]
+          - generic [ref=f15e234]:
+            - generic [ref=f15e235]:
+              - generic [ref=f15e236]: Brand Takeover 🤠
+              - generic [ref=f15e237]: 🤠
+            - generic [ref=f15e238]:
+              - generic [ref=f15e239]: Design Play Day 🛝
+              - generic [ref=f15e240]: 🛝
+      - group "4 / 7" [ref=f15e241]:
+        - link "Media Angels Brand Consulting Agency Brand Package 🧃 🧃" [ref=f15e242] [cursor=pointer]:
+          - /url: /work/media-angels
+          - generic [ref=f15e243]:
+            - heading "Media Angels" [level=3] [ref=f15e244]
+            - heading "Brand Consulting Agency" [level=4] [ref=f15e245]
+          - generic [ref=f15e247]:
+            - generic [ref=f15e248]: Brand Package 🧃
+            - generic [ref=f15e249]: 🧃
+      - group "5 / 7" [ref=f15e250]:
+        - link "Tindra skincare for teens Brand Package 🧃 🧃 Design Play Day 🛝 🛝" [ref=f15e251] [cursor=pointer]:
+          - /url: /work/tindra
+          - generic [ref=f15e252]:
+            - heading "Tindra" [level=3] [ref=f15e253]
+            - heading "skincare for teens" [level=4] [ref=f15e254]
+          - generic [ref=f15e255]:
+            - generic [ref=f15e256]:
+              - generic [ref=f15e257]: Brand Package 🧃
+              - generic [ref=f15e258]: 🧃
+            - generic [ref=f15e259]:
+              - generic [ref=f15e260]: Design Play Day 🛝
+              - generic [ref=f15e261]: 🛝
+      - group "6 / 7" [ref=f15e262]:
+        - link "Brittany Shuck CRO Strategist Design Play Day 🛝 🛝" [ref=f15e263] [cursor=pointer]:
+          - /url: /work/brittany-shuck
+          - generic [ref=f15e264]:
+            - heading "Brittany Shuck" [level=3] [ref=f15e265]
+            - heading "CRO Strategist" [level=4] [ref=f15e266]
+          - generic [ref=f15e268]:
+            - generic [ref=f15e269]: Design Play Day 🛝
+            - generic [ref=f15e270]: 🛝
+      - group "7 / 7" [ref=f15e271]:
+        - link "Nectar Swedish Candy Cart Design Play Day 🛝 🛝" [ref=f15e272] [cursor=pointer]:
+          - /url: /work/nectar
+          - generic [ref=f15e273]:
+            - heading "Nectar" [level=3] [ref=f15e274]
+            - heading "Swedish Candy Cart" [level=4] [ref=f15e275]
+          - generic [ref=f15e277]:
+            - generic [ref=f15e278]: Design Play Day 🛝
+            - generic [ref=f15e279]: 🛝
+  - img [ref=f15e284]:
+    - generic [ref=f15e286]: Welcome to the creative playground 🛝 Welcome to the creative playground 🛝 Welcome to the creative playground 🛝 Welcome to the creative playground 🛝 Welcome to the creative playground 🛝 Welcome to the creative playground 🛝 Welcome to the creative playground 🛝 Welcome to the creative playground 🛝
+  - generic [ref=f15e292]:
+    - generic [ref=f15e293]: Join 170+ Happy campers in my course, designer's summer camp️ 🏕
+    - generic [ref=f15e296]:
+      - img "Smiley face with a curved smiling mouth and two oval eyes on a light beige round background with a dark border."
+      - generic [ref=f15e297]:
+        - heading "Become a Brand Designer the Fun Way" [level=2] [ref=f15e298]
+        - heading "with the course for people who *hate* online courses" [level=3] [ref=f15e299]
+        - paragraph [ref=f15e300]: Designer’s Summer Camp is the hands-on, hype-you-up course I wish existed when I started my biz. Think of it as design school’s cooler, self-taught cousin—minus the student loans and midterms. Just everything you need to start branding like a pro, in one beginner-friendly course.
+        - link "Explore the camp site →" [ref=f15e302] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=f15e303]: Explore the camp site
+          - generic [ref=f15e304]: →
+    - generic:
+      - generic [ref=f15e305]: 3 modules on brand design + bonus web design, business & marketing modules
+      - img "Video call grid showing participants with some video feeds on and others displaying initials against colorful backgrounds, labeled with names." [ref=f15e309]
+      - generic:
+        - img "Three computer screens showing design software with packaging mockups and branding lesson slides titled 'Brand Guidelines & Files' and 'Client Feedback & Revisions' with a video speaker inset in each screen." [ref=f15e310]
+        - generic [ref=f15e311]: Live weekly workshops + unlimited 1:1 mentorship calls
+      - generic:
+        - img "Design feedback on logo suite for 'The Concord' with primary and secondary logos and a gold logomark, including comments suggesting decoration on the letter C." [ref=f15e313]
+        - generic [ref=f15e314]: Practice IRL briefs with personal feedback
+    - img "Green cartoon star with a smiling face, arms giving thumbs up, and legs wearing shoes."
+    - img "Orange text reading 'BUNK BUDS' in bold, playful font on a light purple scalloped background."
+    - img "A tilted aqua-colored smiley face with black eyes and a curved smile outlined in black."
+  - img "Horizontal border pattern of alternating orange and pale pink squares creating a checkered design." [ref=f15e317]
+  - generic [ref=f15e320]:
+    - generic [ref=f15e322]:
+      - generic [ref=f15e323]: The Blog 🥣
+      - heading "Bookmark-worthy Branding Tips—On Demand" [level=2] [ref=f15e324]
+    - list [ref=f15e326]:
+      - listitem [ref=f15e327]:
+        - 'link "For creatives How to Manage Clients as a Brand Designer: Setting Boundaries, Avoiding Burnout & Staying Professional Tips for Managing Clients" [ref=f15e328] [cursor=pointer]':
+          - /url: "#"
+          - generic [ref=f15e329]: For creatives
+          - 'heading "How to Manage Clients as a Brand Designer: Setting Boundaries, Avoiding Burnout & Staying Professional" [level=3] [ref=f15e333]'
+          - paragraph [ref=f15e335]: Tips for Managing Clients
+      - listitem [ref=f15e336]:
+        - link "For clients The Client’s Survival Guide to Working with a Brand Designer A No-Stress Guide to Nail Your Branding Project" [ref=f15e337] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=f15e338]: For clients
+          - heading "The Client’s Survival Guide to Working with a Brand Designer" [level=3] [ref=f15e342]
+          - paragraph [ref=f15e344]: A No-Stress Guide to Nail Your Branding Project
+      - listitem [ref=f15e345]:
+        - link "For clients Business 7 Signs Your Business Needs a Branding Refresh (Plus, How to Get It Right This Time)" [ref=f15e346] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=f15e347]:
+            - generic [ref=f15e348]: For clients
+            - generic [ref=f15e350]: Business
+          - heading "7 Signs Your Business Needs a Branding Refresh" [level=3] [ref=f15e353]
+          - paragraph [ref=f15e355]: (Plus, How to Get It Right This Time)
+  - generic [ref=f15e358]:
+    - generic [ref=f15e360]:
+      - generic [ref=f15e361]: The design diaries podcast 🎙️
+      - heading "Confessions of a self-taught brand designer" [level=2] [ref=f15e362]
+      - paragraph [ref=f15e363]: Part pep talk, part creative confessional—The Design Diaries is where I spill the unfiltered thoughts, lessons, and tea from life as an entrepreneur. So, if you’ve ever wanted to build a brand, grow a creative business, set better boundaries, or just hear what it really looks like behind the scenes, this one's for you, friend!
+      - link "Explore the camp site →" [ref=f15e365] [cursor=pointer]:
+        - /url: https://creators.spotify.com/pod/profile/atnndesign/
+        - generic [ref=f15e366]: Explore the camp site
+        - generic [ref=f15e367]: →
+    - iframe [ref=f15e370]:
+      
+  - img "Horizontal pattern of alternating vertical pink and orange stripes." [ref=f15e372]
+  - generic [ref=f15e375]:
+    - generic [ref=f15e377]:
+      - generic [ref=f15e378]: The Shop
+      - heading "Bestselling Resources for Creatives" [level=2] [ref=f15e379]
+      - paragraph [ref=f15e381]: Shop the Creative Playground 🛝 full of resources that I use in-studio, with clients, and with gusto. You're entering a NO GATEKEEPING ZONE, so enjoy rummaging through my not-so-secret formulas!
+    - region "carousel" [ref=f15e382]:
+      - generic [ref=f15e383]:
+        - group "1 of 4" [ref=f15e384]:
+          - link "Digital dashboard layout for Biz HQ including weekly planner, reminders, notes, and master business hub sections with templates and links. Notion Biz HQ Template Bundle $79 The ultimate bundle with 15 templates for creative freelancers and studio owners to help you run your biz & manage ideas, projects, finances, and everything in between!" [ref=f15e385] [cursor=pointer]:
+            - /url: https://atnndesign.myshopify.com/products/notion-biz-hq-template-bundle
+            - img "Digital dashboard layout for Biz HQ including weekly planner, reminders, notes, and master business hub sections with templates and links." [ref=f15e386]
+            - generic [ref=f15e387]:
+              - heading "Notion Biz HQ Template Bundle" [level=3] [ref=f15e388]
+              - generic [ref=f15e389]: $79
+            - paragraph [ref=f15e391]: The ultimate bundle with 15 templates for creative freelancers and studio owners to help you run your biz & manage ideas, projects, finances, and everything in between!
+        - group "2 of 4" [ref=f15e392]:
+          - link "Front page of a brand guidelines InDesign template showing client details, a table of contents, and labels highlighting 25 pages and InDesign template features. Brand Guidelines Template $26 A 2-in-1 template for a comprehensive branding presentation that will make your clients feel confident and taken care of with their handoff!" [ref=f15e393] [cursor=pointer]:
+            - /url: https://atnndesign.myshopify.com/products/brand-guidelines-template
+            - img "Front page of a brand guidelines InDesign template showing client details, a table of contents, and labels highlighting 25 pages and InDesign template features." [ref=f15e394]
+            - generic [ref=f15e395]:
+              - heading "Brand Guidelines Template" [level=3] [ref=f15e396]
+              - generic [ref=f15e397]: $26
+            - paragraph [ref=f15e399]: A 2-in-1 template for a comprehensive branding presentation that will make your clients feel confident and taken care of with their handoff!
+        - group "3 of 4" [ref=f15e400]:
+          - link "Overlapping pages of branded questionnaire documents titled Collateral Design Info Doc, Website Strategy & Copy Info Doc, and Brand Questionnaire with highlighted sections and a placeholder logo. Design Questionnaire Bundle $38 This bundle features ALL of the questionnaire templates we offer and use for every. single. project." [ref=f15e401] [cursor=pointer]:
+            - /url: https://atnndesign.myshopify.com/products/the-design-questionnaire-bundle
+            - img "Overlapping pages of branded questionnaire documents titled Collateral Design Info Doc, Website Strategy & Copy Info Doc, and Brand Questionnaire with highlighted sections and a placeholder logo." [ref=f15e402]
+            - generic [ref=f15e403]:
+              - heading "Design Questionnaire Bundle" [level=3] [ref=f15e404]
+              - generic [ref=f15e405]: $38
+            - paragraph [ref=f15e407]: This bundle features ALL of the questionnaire templates we offer and use for every. single. project.
+        - group "4 of 4" [ref=f15e408]:
+          - 'link "Four colorful infographic sections with titles: Tips & Guidelines, Resource Library, What You''ll Get, and Project Milestones, each containing text blocks and bullet points. Client Onboarding & Offboarding Guide $22 A must-have bundle for creatives looking to start and end client projects on the perfect foot." [ref=f15e409] [cursor=pointer]':
+            - /url: https://atnndesign.myshopify.com/collections/project-templates/products/client-onboarding-offboarding-guide-bundle?variant=43779679322283
+            - 'img "Four colorful infographic sections with titles: Tips & Guidelines, Resource Library, What You''ll Get, and Project Milestones, each containing text blocks and bullet points." [ref=f15e410]'
+            - generic [ref=f15e411]:
+              - heading "Client Onboarding & Offboarding Guide" [level=3] [ref=f15e412]
+              - generic [ref=f15e413]: $22
+            - paragraph [ref=f15e415]: A must-have bundle for creatives looking to start and end client projects on the perfect foot.
+      - text:  
+  - generic [ref=f15e422]:
+    - heading "Ready to play? 🤠" [level=2] [ref=f15e423]
+    - paragraph [ref=f15e424]: If you’re ready to build your brand the way you’ve always imagined, minus the stress and plus the fun, then make your move! I’m ready to play when you are.
+    - link "Say less. let’s do this 👀 →" [ref=f15e426] [cursor=pointer]:
+      - /url: /inquire
+      - generic [ref=f15e427]: Say less. let’s do this 👀
+      - generic [ref=f15e428]: →
+  - generic [ref=f15e431]:
+    - generic [ref=f15e432]:
+      - generic [ref=f15e433]:
+        - heading "For Clients" [level=2] [ref=f15e434]
+        - list [ref=f15e435]:
+          - listitem [ref=f15e436]:
+            - link "Work with me 🤠" [ref=f15e437] [cursor=pointer]:
+              - /url: /inquire
+          - listitem [ref=f15e438]:
+            - link "Services 🖍️" [ref=f15e439] [cursor=pointer]:
+              - /url: /services
+          - listitem [ref=f15e440]:
+            - link "Portfolio 📓" [ref=f15e441] [cursor=pointer]:
+              - /url: /portfolio
+          - listitem [ref=f15e442]:
+            - link "About 💌" [ref=f15e443] [cursor=pointer]:
+              - /url: /about
+      - generic [ref=f15e444]:
+        - heading "For Creatives" [level=2] [ref=f15e445]
+        - list [ref=f15e446]:
+          - listitem [ref=f15e447]:
+            - link "Resource Shop 🛒" [ref=f15e448] [cursor=pointer]:
+              - /url: https://atnndesign.myshopify.com
+          - listitem [ref=f15e449]:
+            - link "Design Course ⛺" [ref=f15e450] [cursor=pointer]:
+              - /url: https://atnndesign.camp
+          - listitem [ref=f15e451]:
+            - link "The Blog 🥣" [ref=f15e452] [cursor=pointer]:
+              - /url: /blog
+          - listitem [ref=f15e453]:
+            - link "Mentorship calls 🤝" [ref=f15e454] [cursor=pointer]:
+              - /url: /mentorship
+          - listitem [ref=f15e455]:
+            - link "The Podcast 🎙️" [ref=f15e456] [cursor=pointer]:
+              - /url: https://creators.spotify.com/pod/profile/atnndesign/
+      - generic [ref=f15e457]:
+        - heading "Important Stuff" [level=2] [ref=f15e458]
+        - list [ref=f15e459]:
+          - listitem [ref=f15e460]:
+            - link "Partnerships 📹" [ref=f15e461] [cursor=pointer]:
+              - /url: /about#partnership
+          - listitem [ref=f15e462]:
+            - link "Contact Me 💬" [ref=f15e463] [cursor=pointer]:
+              - /url: /inquire
+          - listitem [ref=f15e464]:
+            - link "Privacy Policy 🔓" [ref=f15e465] [cursor=pointer]:
+              - /url: /privacy-policy
+          - listitem [ref=f15e466]
+      - generic [ref=f15e467]:
+        - heading "Quick Links" [level=2] [ref=f15e468]
+        - list [ref=f15e469]:
+          - listitem [ref=f15e470]:
+            - link "Discount codes 🎟" [ref=f15e471] [cursor=pointer]:
+              - /url: https://atnndesign.notion.site/ATNN-Design-Discount-Referral-Codes-875d74a277314a778f5cc06f9359f31a?source=copy_link
+          - listitem [ref=f15e472]:
+            - link "Freebies 💸" [ref=f15e473] [cursor=pointer]:
+              - /url: https://atnndesign.myshopify.com/collections/freebies
+          - listitem [ref=f15e474]:
+            - link "Project availability 🗓️" [ref=f15e475] [cursor=pointer]:
+              - /url: /home#availability
+      - generic [ref=f15e476]:
+        - heading "Join the Newsletter" [level=2] [ref=f15e477]
+        - generic [ref=f15e478]: Loved by 5k+ weekly readers and counting! (We respect your privacy, dw)
+    - generic [ref=f15e491]:
+      - generic [ref=f15e492]: Copyright ATNN Design LLC 2025
+      - generic [ref=f15e493]:
+        - link "Site Credit" [ref=f15e494] [cursor=pointer]:
+          - /url: /site-credit
+        - generic [ref=f15e495]: ATNN Design

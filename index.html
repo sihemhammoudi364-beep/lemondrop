@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lemondrop Studio — Brand &amp; Web Design</title>
+<meta name="description" content="An independent brand and web design studio for founders who'd rather be memorable than safe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Font substitution note: reference uses Platform (Commercial Type) + Garamond Corporate /
+     freight-text-pro (Adobe). Both proprietary — swapped for the closest free equivalents:
+     Schibsted Grotesk (display sans) and EB Garamond (editorial serif). -->
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..600&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ============ SVG shape defs (scalloped masks, drawn arrows) ============ -->
+<svg class="svg-defs" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- Cloud/scallop mask for 3:4 photo frames. Ellipse radii are pre-compensated
+         (ry = rx * 0.75) so lobes render circular inside a 3/4 aspect box. -->
+    <clipPath id="blobCloud" clipPathUnits="objectBoundingBox">
+      <rect x=".14" y=".12" width=".72" height=".76"/>
+      <ellipse cx=".29" cy=".13" rx=".17" ry=".1275"/>
+      <ellipse cx=".50" cy=".13" rx=".17" ry=".1275"/>
+      <ellipse cx=".71" cy=".13" rx=".17" ry=".1275"/>
+      <ellipse cx=".15" cy=".30" rx=".1467" ry=".11"/>
+      <ellipse cx=".15" cy=".50" rx=".1467" ry=".11"/>
+      <ellipse cx=".15" cy=".70" rx=".1467" ry=".11"/>
+      <ellipse cx=".85" cy=".30" rx=".1467" ry=".11"/>
+      <ellipse cx=".85" cy=".50" rx=".1467" ry=".11"/>
+      <ellipse cx=".85" cy=".70" rx=".1467" ry=".11"/>
+      <ellipse cx=".29" cy=".87" rx=".17" ry=".1275"/>
+      <ellipse cx=".50" cy=".87" rx=".17" ry=".1275"/>
+      <ellipse cx=".71" cy=".87" rx=".17" ry=".1275"/>
+    </clipPath>
+
+    <!-- 8-petal flower for square boxes -->
+    <clipPath id="flower8" clipPathUnits="objectBoundingBox">
+      <circle cx=".5" cy=".5" r=".30"/>
+      <circle cx=".5" cy=".19" r=".19"/>
+      <circle cx=".5" cy=".81" r=".19"/>
+      <circle cx=".19" cy=".5" r=".19"/>
+      <circle cx=".81" cy=".5" r=".19"/>
+      <circle cx=".28" cy=".28" r=".175"/>
+      <circle cx=".72" cy=".28" r=".175"/>
+      <circle cx=".28" cy=".72" r=".175"/>
+      <circle cx=".72" cy=".72" r=".175"/>
+    </clipPath>
+
+    <!-- Wobbly pill used for the little category chips -->
+    <clipPath id="wobblyPill" clipPathUnits="objectBoundingBox">
+      <rect x="0" y=".14" width="1" height=".72" rx=".04"/>
+      <ellipse cx=".08" cy=".28" rx=".055" ry=".26"/>
+      <ellipse cx=".24" cy=".22" rx=".055" ry=".26"/>
+      <ellipse cx=".40" cy=".28" rx=".055" ry=".26"/>
+      <ellipse cx=".56" cy=".22" rx=".055" ry=".26"/>
+      <ellipse cx=".72" cy=".28" rx=".055" ry=".26"/>
+      <ellipse cx=".88" cy=".22" rx=".055" ry=".26"/>
+      <ellipse cx=".08" cy=".74" rx=".055" ry=".26"/>
+      <ellipse cx=".24" cy=".80" rx=".055" ry=".26"/>
+      <ellipse cx=".40" cy=".74" rx=".055" ry=".26"/>
+      <ellipse cx=".56" cy=".80" rx=".055" ry=".26"/>
+      <ellipse cx=".72" cy=".74" rx=".055" ry=".26"/>
+      <ellipse cx=".88" cy=".80" rx=".055" ry=".26"/>
+    </clipPath>
+  </defs>
+</svg>
+
+<!-- ============ ANNOUNCEMENT BAR ============ -->
+<div class="announce">
+  <p class="announce__item">Now booking projects for October &amp; November</p>
+</div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="logo" href="#top" aria-label="Lemondrop Studio, home">
+      <span class="logo__a">lemon</span><span class="logo__b">drop</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#services">Services <span class="caret" aria-hidden="true">↓</span></a>
+      <a href="#work">Work <span aria-hidden="true">📁</span></a>
+      <a href="#journal">Resources <span aria-hidden="true">🧃</span> <span class="caret" aria-hidden="true">↓</span></a>
+      <a href="#about">About <span aria-hidden="true">💐</span></a>
+    </nav>
+
+    <a class="btn btn--lavender nav__cta" href="#contact">
+      Start a project <span aria-hidden="true">🗓</span> <span class="btn__arrow" aria-hidden="true">→</span>
+    </a>
+
+    <button class="nav__burger" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </div>
+  <div class="nav__rule" aria-hidden="true"></div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" hidden>
+  <a href="#services">Services</a>
+  <a href="#work">Work</a>
+  <a href="#journal">Resources</a>
+  <a href="#about">About</a>
+  <a class="btn btn--lavender" href="#contact">Start a project <span class="btn__arrow" aria-hidden="true">→</span></a>
+</div>
+
+<main id="top">
+
+<!-- ============ 1. HERO ============ -->
+<section class="hero">
+  <div class="wrap hero__grid">
+
+    <div class="hero__copy">
+      <span class="hero__emoji" data-float aria-hidden="true">🤠</span>
+      <h1 class="hero__title">
+        <span class="line" data-reveal-line>Bold Little Brands</span>
+        <span class="line" data-reveal-line>Made to Be Loved</span>
+        <span class="line line--serif" data-reveal-line><span data-typewriter data-text="Brand &amp; Web Design">Brand &amp; Web Design</span><span class="caret-blink" aria-hidden="true"></span></span>
+      </h1>
+      <div class="dashed-rule" data-reveal aria-hidden="true"></div>
+      <p class="hero__sub" data-reveal>Where <em>Small</em> Ideas Get <em>Loud</em></p>
+      <a class="btn btn--lavender btn--lg" href="#contact" data-reveal>
+        Start a project <span aria-hidden="true">🧃</span> <span class="btn__arrow" aria-hidden="true">→</span>
+      </a>
+
+      <!-- hand-drawn looping arrow, original path -->
+      <svg class="hero__arrow" viewBox="0 0 240 120" fill="none" aria-hidden="true" data-draw>
+        <path d="M4 26 C 90 10, 168 34, 196 66 C 210 84, 196 106, 172 102 C 148 98, 142 70, 168 56 C 196 41, 232 52, 236 62"
+              stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M236 62 L 220 55 M236 62 L 222 73" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <div class="hero__media">
+      <!-- ASSET: hero portrait, studio-lit, plain warm-grey seamless backdrop,
+           subject 3/4 turned, natural shadow. -->
+      <div class="blob-frame" data-parallax="-30">
+        <img class="ph ph--portrait" src="assets/img/01-hero-portrait.png" alt="Priya, founder of Lemondrop Studio, holding a laptop in the studio"
+             width="896" height="1200" fetchpriority="high" decoding="async">
+      </div>
+
+      <span class="tape tape--chartreuse hero__tape" data-float="6">Hi, I’m Priya!</span>
+
+      <!-- rotating seal -->
+      <div class="seal" data-spin>
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <defs><path id="sealPath" d="M60,60 m-42,0 a42,42 0 1,1 84,0 a42,42 0 1,1 -84,0"/></defs>
+          <circle cx="60" cy="60" r="60" fill="var(--maroon)"/>
+          <text class="seal__text"><textPath href="#sealPath" startOffset="0">THE BRAND WORKSHOP • EST. 2018 • </textPath></text>
+        </svg>
+        <span class="seal__mark" aria-hidden="true">✽</span>
+      </div>
+
+      <span class="hero__juice" data-float="10" aria-hidden="true">🧃</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. INTRO / WELCOME ============ -->
+<section class="intro">
+  <div class="wrap">
+    <div class="intro__panel">
+      <div class="intro__blobs">
+        <div class="blob blob--circle" data-reveal>
+          <span>A tiny<br>studio—</span>
+        </div>
+        <div class="blob blob--flower" data-reveal>
+          <span>with big<br>opinions</span>
+        </div>
+      </div>
+
+      <div class="intro__copy">
+        <h2 class="h2-serif" data-reveal>Welcome to the<br>Brand Workshop</h2>
+        <p class="intro__aka" data-reveal>(aka, Lemondrop Studio)</p>
+        <p class="body-serif" data-reveal>—an independent brand and web studio for founders who’d rather be
+          memorable than safe. We build identities that sound like you, look like nobody
+          else, and still do the boring job of selling things.</p>
+        <a class="btn btn--lavender" href="#services" data-reveal>
+          Explore services <span aria-hidden="true">🖍</span> <span class="btn__arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. ABOUT ============ -->
+<section class="about grid-bg grid-bg--lavender" id="about">
+  <div class="wrap about__grid">
+    <div class="about__media">
+      <span class="sticker sticker--pink" aria-hidden="true"></span>
+      <!-- ASSET: candid founder photo, 4:5, warm neutral wall, soft daylight -->
+      <img class="ph ph--about photo-tilt" src="assets/img/02-about-portrait.png" alt="Priya laughing, photographed against a warm wall in her studio"
+             width="928" height="1152" loading="lazy" decoding="async">
+      <div class="fact-card" data-reveal>
+        <p>🧋 Oat latte loyalist</p>
+        <p>🍒 Serial rule-bender</p>
+        <p>🫶 (oh, and founder of Lemondrop)</p>
+      </div>
+    </div>
+
+    <div class="about__copy">
+      <span class="tape tape--chartreuse" data-reveal>Oh Hey, I’m Priya!</span>
+      <h2 class="h2-serif" data-reveal>Making brands that are impossible to scroll past since 2018</h2>
+      <p data-reveal>I taught myself this job the long way round — freelance gigs, borrowed software,
+        a lot of bad first drafts. What that gave me is a stubborn belief that the interesting
+        option is almost always the safer one commercially.</p>
+      <p data-reveal>So Lemondrop runs on a simple idea: a brand should feel like a place, not a
+        PDF. We build the whole world — the mark, the type, the packaging, the site — and
+        we make the process genuinely pleasant while we’re at it.</p>
+      <p data-reveal>Small team, short timelines, no account managers between you and the person
+        actually doing the work.</p>
+      <a class="btn btn--outline" href="#about" data-reveal>
+        Get to know me <span aria-hidden="true">🧋</span> <span class="btn__arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="press">
+    <div class="press__band">Clients I’ve launched — and the press followed <span aria-hidden="true">👀</span></div>
+    <div class="press__strip">
+      <div class="press__track" data-marquee data-speed="46">
+        <span class="press__label">Not to name-drop, but you’ll find my clients in</span>
+        <span class="press__logo">The Fold</span>
+        <span class="press__logo press__logo--sans">MARIGOLD</span>
+        <span class="press__logo">Courier Weekly</span>
+        <span class="press__logo press__logo--sans">SUNDAY EDIT</span>
+        <span class="press__logo">House &amp; Haven</span>
+        <span class="press__logo press__logo--sans">PAPERCUT</span>
+        <span class="press__logo">Nine to Thrive</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. SERVICES ============ -->
+<section class="services" id="services">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>The Services <span aria-hidden="true">🖍</span></p>
+    <h2 class="h2-serif center services__title" data-reveal>Three ways to get a brand you’ll actually want to show off.</h2>
+
+    <div class="services__grid">
+      <article class="svc svc--lavender" data-reveal>
+        <span class="tape tape--chartreuse svc__tape">Most popular — 5 days</span>
+        <span class="svc__icon" aria-hidden="true">🧃</span>
+        <h3>Branding</h3>
+        <p class="svc__sub">The Week-Long Brand</p>
+        <!-- ASSET: flat-lay of brand collateral fanned out, top-down, warm paper -->
+        <img class="ph ph--svc" src="assets/img/03-svc-branding.png" alt="Flat lay of a brand identity kit: cards, colour swatches and stickers"
+             width="1200" height="896" loading="lazy" decoding="async">
+        <a class="btn btn--outline" href="#contact">I need this <span class="btn__arrow" aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="svc svc--coral" data-reveal>
+        <span class="tape tape--chartreuse svc__tape">The bundle — 4 weeks</span>
+        <span class="svc__icon" aria-hidden="true">🤠</span>
+        <h3>Brand, Web &amp;<br>Collateral</h3>
+        <p class="svc__sub">The Full Takeover</p>
+        <!-- ASSET: packaging + laptop mockup cluster, slight perspective -->
+        <img class="ph ph--svc" src="assets/img/04-svc-bundle.png" alt="Branded packaging and a laptop showing a website layout"
+             width="1200" height="896" loading="lazy" decoding="async">
+        <a class="btn btn--outline" href="#contact">Take a look <span class="btn__arrow" aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="svc svc--cornflower" data-reveal>
+        <span class="tape tape--chartreuse svc__tape">VIP day — 6 hrs</span>
+        <span class="svc__icon" aria-hidden="true">🛝</span>
+        <h3>VIP Day</h3>
+        <p class="svc__sub">The Design Sprint</p>
+        <!-- ASSET: sticker sheet + phone mockup collage on grid paper -->
+        <img class="ph ph--svc" src="assets/img/05-svc-vipday.png" alt="Design sprint flat lay of stickers, cards and a phone on grid paper"
+             width="1200" height="896" loading="lazy" decoding="async">
+        <a class="btn btn--outline" href="#contact">Let’s play <span class="btn__arrow" aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. TESTIMONIALS ============ -->
+<section class="quotes" aria-roledescription="carousel" aria-label="Client testimonials">
+  <div class="quotes__viewport">
+    <div class="quotes__track" id="quoteTrack">
+
+      <figure class="quote">
+        <div class="quote__body">
+          <blockquote>“We came in with a mood board and half an idea. They turned it into a brand our
+            customers now quote back to us.”</blockquote>
+          <figcaption>— Maya Okonkwo, Salt &amp; Sorrel</figcaption>
+        </div>
+        <!-- ASSET: client product shot in situ, warm interior -->
+        <img class="ph ph--quote" src="assets/img/06-quote-salt.png" alt="Salt & Sorrel pantry packaging on a kitchen counter"
+             width="1024" height="1024" loading="lazy" decoding="async">
+      </figure>
+
+      <figure class="quote">
+        <div class="quote__body">
+          <blockquote>“Launch week did three times what we planned for. Half of that was the packaging —
+            people bought it for the label.”</blockquote>
+          <figcaption>— Daniel Reyes, Halfmoon Goods</figcaption>
+        </div>
+        <img class="ph ph--quote" src="assets/img/07-quote-halfmoon.png" alt="Halfmoon Goods label-forward packaging lined up on a shelf"
+             width="1024" height="1024" loading="lazy" decoding="async">
+      </figure>
+
+      <figure class="quote">
+        <div class="quote__body">
+          <blockquote>“I’ve worked with four studios. This is the first one that didn’t make me explain
+            my own business back to myself.”</blockquote>
+          <figcaption>— Tess Lindqvist, Fieldnote</figcaption>
+        </div>
+        <img class="ph ph--quote" src="assets/img/08-quote-fieldnote.png" alt="Fieldnote stationery and letterpress cards on a desk"
+             width="1024" height="1024" loading="lazy" decoding="async">
+      </figure>
+
+    </div>
+  </div>
+  <div class="quotes__nav">
+    <button type="button" class="arrow" data-quote="prev" aria-label="Previous testimonial">←</button>
+    <button type="button" class="arrow" data-quote="next" aria-label="Next testimonial">→</button>
+  </div>
+</section>
+
+<div class="checker" aria-hidden="true"></div>
+
+<!-- ============ 6. PORTFOLIO ============ -->
+<section class="work" id="work">
+  <div class="wrap work__head">
+    <div>
+      <p class="eyebrow" data-reveal>Projects I’ve been crushing on <span aria-hidden="true">🔥</span></p>
+      <h2 class="h2-serif" data-reveal>This could be your brand, but you’re playing <span class="eyes" aria-hidden="true">👀</span></h2>
+    </div>
+    <a class="btn btn--lavender" href="#work" data-reveal>
+      Browse the work <span aria-hidden="true">📁</span> <span class="btn__arrow" aria-hidden="true">→</span>
+    </a>
+  </div>
+
+  <div class="work__rail" data-drag-rail>
+    <a class="card" href="#work">
+      <span class="chip chip--cornflower">Featured!</span>
+      <!-- ASSET: project cover, 4:5, brand-forward still life -->
+      <img class="ph ph--card" src="assets/img/09-work-salt.png" alt="Salt & Sorrel brand and packaging project"
+             width="928" height="1152" loading="lazy" decoding="async">
+      <h3>Salt &amp; Sorrel</h3><p>Brand + Packaging</p>
+    </a>
+    <a class="card" href="#work">
+      <span class="chip chip--cornflower">Featured!</span>
+      <img class="ph ph--card" src="assets/img/10-work-halfmoon.png" alt="Halfmoon Goods brand and web project"
+             width="928" height="1152" loading="lazy" decoding="async">
+      <h3>Halfmoon Goods</h3><p>Brand + Web</p>
+    </a>
+    <a class="card" href="#work">
+      <img class="ph ph--card" src="assets/img/11-work-fieldnote.png" alt="Fieldnote identity project"
+             width="928" height="1152" loading="lazy" decoding="async">
+      <h3>Fieldnote</h3><p>Identity</p>
+    </a>
+    <a class="card" href="#work">
+      <span class="chip chip--pink">New!</span>
+      <img class="ph ph--card" src="assets/img/12-work-copper.png" alt="Copper Hour brand and collateral project"
+             width="928" height="1152" loading="lazy" decoding="async">
+      <h3>Copper Hour</h3><p>Brand + Collateral</p>
+    </a>
+    <a class="card" href="#work">
+      <img class="ph ph--card" src="assets/img/13-work-marigold.png" alt="Marigold Bakehouse brand and signage project"
+             width="928" height="1152" loading="lazy" decoding="async">
+      <h3>Marigold Bakehouse</h3><p>Brand + Signage</p>
+    </a>
+  </div>
+</section>
+
+<!-- ============ 7. WAVY MARQUEE ============ -->
+<div class="wavy" aria-hidden="true">
+  <div class="wavy__track" data-marquee data-speed="30">
+    <span>Let’s make something loud ✷ Let’s make something loud ✷ Let’s make something loud ✷ </span>
+    <span>Let’s make something loud ✷ Let’s make something loud ✷ Let’s make something loud ✷ </span>
+  </div>
+</div>
+
+<!-- ============ 8. COURSE ============ -->
+<section class="course">
+  <div class="wrap">
+    <div class="course__panel">
+      <span class="tape tape--coral course__tape">Join 240+ students in Brand School <span aria-hidden="true">⛺</span></span>
+
+      <div class="course__grid">
+        <div class="course__copy">
+          <span class="doodle doodle--star" aria-hidden="true">✷</span>
+          <span class="doodle doodle--smile" aria-hidden="true">☺</span>
+          <h2 class="h2-sans" data-reveal>Learn Brand Design the Fun Way</h2>
+          <p class="course__sub" data-reveal>with the course for people who <em>*hate*</em> online courses</p>
+          <p data-reveal>Brand School is the hands-on course I wanted when I started out. Think design
+            school’s cheaper, faster cousin — minus the loans, the critique panels and the
+            8am lectures. Everything you need to brand like a professional, in one
+            beginner-friendly run.</p>
+          <a class="btn btn--outline" href="#journal" data-reveal>Explore the course <span class="btn__arrow" aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="course__media">
+          <!-- ASSET: collage of course screens — video call grid, slide deck, feedback doc -->
+          <img class="ph ph--course" src="assets/img/14-course-collage.png" alt="Brand School course workspace: laptop, handouts and swatches"
+             width="1200" height="896" loading="lazy" decoding="async">
+          <p class="annot annot--1">4 modules + bonus web,<br>pricing &amp; client modules</p>
+          <p class="annot annot--2">Live monthly crits +<br>unlimited feedback</p>
+          <p class="annot annot--3">Real briefs with<br>personal feedback</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9. JOURNAL ============ -->
+<section class="journal" id="journal">
+  <div class="wrap">
+    <p class="eyebrow center" data-reveal>The Journal <span aria-hidden="true">🧃</span></p>
+    <h2 class="h2-serif center" data-reveal>Branding advice worth the bookmark</h2>
+
+    <div class="journal__grid">
+      <article class="post" data-reveal>
+        <!-- ASSET: editorial lifestyle photo, 3:2, muted warm tones -->
+        <img class="ph ph--post" src="assets/img/15-journal-boundaries.png" alt="Priya sitting with a phone, thinking through a client conversation"
+             width="1264" height="848" loading="lazy" decoding="async">
+        <span class="chip chip--lavender">For creatives</span>
+        <h3>How to hold a boundary with a client without losing the client</h3>
+        <hr>
+        <p>Scripts for the four conversations everyone dreads</p>
+      </article>
+
+      <article class="post" data-reveal>
+        <img class="ph ph--post" src="assets/img/16-journal-process.png" alt="A moodboard being arranged from swatches and paper samples"
+             width="1264" height="848" loading="lazy" decoding="async">
+        <span class="chip chip--lavender">For clients</span>
+        <h3>What actually happens during a branding project</h3>
+        <hr>
+        <p>A week-by-week guide, no jargon</p>
+      </article>
+
+      <article class="post" data-reveal>
+        <img class="ph ph--post" src="assets/img/17-journal-refresh.png" alt="A small-business owner working at a laptop in her shop"
+             width="1264" height="848" loading="lazy" decoding="async">
+        <span class="chip chip--lavender">For clients</span>
+        <span class="chip chip--peach">Business</span>
+        <h3>Seven signs your business has outgrown its branding</h3>
+        <hr>
+        <p>And how to fix it without starting over</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10. PODCAST ============ -->
+<section class="pod grid-bg grid-bg--maroon">
+  <div class="wrap pod__grid">
+    <div class="pod__copy">
+      <p class="eyebrow" data-reveal>The Podcast <span aria-hidden="true">🎙</span></p>
+      <h2 class="h2-serif" data-reveal>Field notes from a self-taught designer</h2>
+      <p data-reveal>Thirty minutes a week on pricing, difficult feedback, creative burnout and the
+        parts of running a studio nobody posts about. New episodes every Tuesday.</p>
+      <a class="btn btn--outline" href="#journal" data-reveal>Listen in <span class="btn__arrow" aria-hidden="true">→</span></a>
+    </div>
+    <div class="pod__media">
+      <!-- ASSET: podcast cover art, 1:1, bold type on flat colour -->
+      <img class="ph ph--pod" src="assets/img/18-podcast-cover.png" alt="Field Notes podcast cover: a vintage ribbon microphone on coral"
+             width="1024" height="1024" loading="lazy" decoding="async">
+      <button class="play" type="button" aria-label="Play latest episode">▶</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 11. SHOP ============ -->
+<section class="shop">
+  <div class="wrap">
+    <p class="eyebrow center" data-reveal>The Shop <span aria-hidden="true">🛍</span></p>
+    <h2 class="h2-serif center" data-reveal>Templates &amp; tools for creatives</h2>
+
+    <div class="shop__grid">
+      <a class="product" href="#journal" data-reveal>
+        <!-- ASSET: product mockup on flat pastel background, 1:1 -->
+        <img class="ph ph--product ph--lavender" src="assets/img/19-shop-studiohq.png" alt="Studio HQ template bundle shown on a laptop and tablet"
+             width="1024" height="1024" loading="lazy" decoding="async">
+        <h3>Studio HQ Template Bundle</h3><p class="price">$64</p>
+      </a>
+      <a class="product" href="#journal" data-reveal>
+        <img class="ph ph--product ph--chartreuse" src="assets/img/20-shop-guidelines.png" alt="Brand guidelines template shown as an open booklet"
+             width="1024" height="1024" loading="lazy" decoding="async">
+        <h3>Brand Guidelines Template</h3><p class="price">$38</p>
+      </a>
+      <a class="product" href="#journal" data-reveal>
+        <img class="ph ph--product ph--pink" src="assets/img/21-shop-proposal.png" alt="Client proposal kit shown as a printed document"
+             width="1024" height="1024" loading="lazy" decoding="async">
+        <h3>Client Proposal Kit</h3><p class="price">$29</p>
+      </a>
+      <a class="product" href="#journal" data-reveal>
+        <img class="ph ph--product ph--cornflower" src="assets/img/22-shop-carousel.png" alt="Carousel pack shown across three phone screens"
+             width="1024" height="1024" loading="lazy" decoding="async">
+        <h3>Carousel Pack — 40 Slides</h3><p class="price">$22</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 12. CTA ============ -->
+<section class="cta stripes" id="contact">
+  <div class="cta__card">
+    <span class="cta__flower" aria-hidden="true">✽</span>
+    <h2 class="h2-sans" data-reveal>So — shall we make it loud? <span aria-hidden="true">🤠</span></h2>
+    <p class="body-serif" data-reveal>If you’re ready to build the brand you keep describing to people at parties,
+      let’s get it out of your head and onto a shelf. Tell me what you’re making.</p>
+    <a class="btn btn--lavender btn--lg" href="#contact" data-reveal>
+      Say less, let’s go <span aria-hidden="true">👀</span> <span class="btn__arrow" aria-hidden="true">→</span>
+    </a>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ 13. FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__col">
+      <h3>For Clients</h3>
+      <a href="#contact">Work with me 🤩</a>
+      <a href="#services">Services 🖍</a>
+      <a href="#work">Portfolio 📁</a>
+      <a href="#about">About 💐</a>
+    </div>
+    <div class="footer__col">
+      <h3>For Creatives</h3>
+      <a href="#journal">Resource shop 🛍</a>
+      <a href="#journal">Brand School ⛺</a>
+      <a href="#journal">The journal 🧃</a>
+      <a href="#journal">Mentoring 🤝</a>
+      <a href="#journal">The podcast 🎙</a>
+    </div>
+    <div class="footer__col">
+      <h3>Important Stuff</h3>
+      <a href="#contact">Partnerships 📮</a>
+      <a href="#contact">Contact 💬</a>
+      <a href="#contact">Privacy policy 🔓</a>
+    </div>
+    <div class="footer__col">
+      <h3>Quick Links</h3>
+      <a href="#journal">Discount codes 🖍</a>
+      <a href="#journal">Freebies 💸</a>
+      <a href="#contact">Availability 🗓</a>
+    </div>
+
+    <form class="newsletter" onsubmit="return false;">
+      <h3>Join the Newsletter</h3>
+      <p>Read by 5,200 designers and founders. We won’t sell your email, obviously.</p>
+      <label class="sr-only" for="nl">Email address</label>
+      <input id="nl" type="email" placeholder="EMAIL ADDRESS" autocomplete="email">
+      <button class="btn btn--lavender" type="submit">Join <span class="btn__arrow" aria-hidden="true">→</span></button>
+    </form>
+  </div>
+
+  <div class="footer__base">
+    <span class="logo logo--footer"><span class="logo__a">lemon</span><span class="logo__b">drop</span></span>
+    <p>© 2026 Lemondrop Studio. Made somewhere warm.</p>
+  </div>
+</footer>
+
+<!-- No smooth-scroll library by design: the reference scrolls natively and uses
+     GSAP for animation only. Adding Lenis here made the page feel laggy. -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

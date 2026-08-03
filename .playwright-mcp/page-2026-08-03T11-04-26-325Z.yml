@@ -1,0 +1,344 @@
+- generic [active] [ref=e1]:
+  - paragraph [ref=e3]: Now booking projects for October & November
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link "Lemondrop Studio, home" [ref=e6] [cursor=pointer]:
+        - /url: "#top"
+        - text: lemondrop
+      - navigation "Primary" [ref=e7]:
+        - link "Services" [ref=e8] [cursor=pointer]:
+          - /url: "#services"
+          - text: Services
+          - generic [ref=e9]: ↓
+        - link "Work" [ref=e10] [cursor=pointer]:
+          - /url: "#work"
+          - text: Work 📁
+        - link "Resources" [ref=e11] [cursor=pointer]:
+          - /url: "#journal"
+          - text: Resources 🧃
+          - generic [ref=e12]: ↓
+        - link "About" [ref=e13] [cursor=pointer]:
+          - /url: "#about"
+          - text: About 💐
+      - link "Start a project" [ref=e14] [cursor=pointer]:
+        - /url: "#contact"
+        - text: Start a project
+        - generic [ref=e15]: 🗓
+        - generic [ref=e16]: →
+  - main [ref=e18]:
+    - generic [ref=e20]:
+      - generic [ref=e21]:
+        - generic [ref=e22]: 🤠
+        - heading "Bold Little Brands Made to Be Loved" [level=1] [ref=e23]:
+          - generic [ref=e24]: Bold Little Brands
+          - generic [ref=e25]: Made to Be Loved
+        - paragraph [ref=e29]:
+          - text: Where
+          - emphasis [ref=e30]: Small
+          - text: Ideas Get
+          - emphasis [ref=e31]: Loud
+        - link "Start a project" [ref=e32] [cursor=pointer]:
+          - /url: "#contact"
+          - text: Start a project
+          - generic [ref=e33]: 🧃
+          - generic [ref=e34]: →
+      - generic [ref=e35]:
+        - img "Priya, founder of Lemondrop Studio, holding a laptop in the studio" [ref=e37]
+        - generic [ref=e38]: Hi, I’m Priya!
+        - generic [ref=e39]:
+          - img [ref=e40]:
+            - generic [ref=e42]: THE BRAND WORKSHOP • EST. 2018 •
+          - generic [ref=e43]: ✽
+        - generic [ref=e44]: 🧃
+    - generic [ref=e47]:
+      - generic [ref=e48]:
+        - generic [ref=e49]: A tinystudio—
+        - generic [ref=e52]: with bigopinions
+      - generic [ref=e54]:
+        - heading "Welcome to the Brand Workshop" [level=2] [ref=e55]: Welcome to theBrand Workshop
+        - paragraph [ref=e56]: (aka, Lemondrop Studio)
+        - paragraph [ref=e57]: —an independent brand and web studio for founders who’d rather be memorable than safe. We build identities that sound like you, look like nobody else, and still do the boring job of selling things.
+        - link "Explore services" [ref=e58] [cursor=pointer]:
+          - /url: "#services"
+          - text: Explore services
+          - generic [ref=e59]: 🖍
+          - generic [ref=e60]: →
+    - generic [ref=e61]:
+      - generic [ref=e62]:
+        - generic [ref=e63]:
+          - img "Priya laughing, photographed against a warm wall in her studio" [ref=e65]
+          - generic [ref=e66]:
+            - paragraph [ref=e67]: 🧋 Oat latte loyalist
+            - paragraph [ref=e68]: 🍒 Serial rule-bender
+            - paragraph [ref=e69]: 🫶 (oh, and founder of Lemondrop)
+        - generic [ref=e70]:
+          - generic [ref=e71]: Oh Hey, I’m Priya!
+          - heading "Making brands that are impossible to scroll past since 2018" [level=2] [ref=e72]
+          - paragraph [ref=e73]: I taught myself this job the long way round — freelance gigs, borrowed software, a lot of bad first drafts. What that gave me is a stubborn belief that the interesting option is almost always the safer one commercially.
+          - paragraph [ref=e74]: "So Lemondrop runs on a simple idea: a brand should feel like a place, not a PDF. We build the whole world — the mark, the type, the packaging, the site — and we make the process genuinely pleasant while we’re at it."
+          - paragraph [ref=e75]: Small team, short timelines, no account managers between you and the person actually doing the work.
+          - link "Get to know me" [ref=e76] [cursor=pointer]:
+            - /url: "#about"
+            - text: Get to know me
+            - generic [ref=e77]: 🧋
+            - generic [ref=e78]: →
+      - generic [ref=e79]:
+        - generic [ref=e80]: Clients I’ve launched — and the press followed 👀
+        - generic [ref=e82]:
+          - generic [ref=e83]: Not to name-drop, but you’ll find my clients in
+          - generic [ref=e84]: The Fold
+          - generic [ref=e85]: MARIGOLD
+          - generic [ref=e86]: Courier Weekly
+          - generic [ref=e87]: SUNDAY EDIT
+          - generic [ref=e88]: House & Haven
+          - generic [ref=e89]: PAPERCUT
+          - generic [ref=e90]: Nine to Thrive
+          - generic [ref=e91]: Not to name-drop, but you’ll find my clients in
+          - generic [ref=e92]: The Fold
+          - generic [ref=e93]: MARIGOLD
+          - generic [ref=e94]: Courier Weekly
+          - generic [ref=e95]: SUNDAY EDIT
+          - generic [ref=e96]: House & Haven
+          - generic [ref=e97]: PAPERCUT
+          - generic [ref=e98]: Nine to Thrive
+    - generic [ref=e100]:
+      - paragraph [ref=e101]: The Services 🖍
+      - heading "Three ways to get a brand you’ll actually want to show off." [level=2] [ref=e102]
+      - generic [ref=e103]:
+        - article [ref=e104]:
+          - generic [ref=e105]: Most popular — 5 days
+          - generic [ref=e106]: 🧃
+          - heading "Branding" [level=3] [ref=e107]
+          - paragraph [ref=e108]: The Week-Long Brand
+          - 'img "Flat lay of a brand identity kit: cards, colour swatches and stickers" [ref=e109]'
+          - link "I need this" [ref=e110] [cursor=pointer]:
+            - /url: "#contact"
+            - text: I need this
+            - generic [ref=e111]: →
+        - article [ref=e112]:
+          - generic [ref=e113]: The bundle — 4 weeks
+          - generic [ref=e114]: 🤠
+          - heading "Brand, Web & Collateral" [level=3] [ref=e115]: Brand, Web &Collateral
+          - paragraph [ref=e116]: The Full Takeover
+          - img "Branded packaging and a laptop showing a website layout" [ref=e117]
+          - link "Take a look" [ref=e118] [cursor=pointer]:
+            - /url: "#contact"
+            - text: Take a look
+            - generic [ref=e119]: →
+        - article [ref=e120]:
+          - generic [ref=e121]: VIP day — 6 hrs
+          - generic [ref=e122]: 🛝
+          - heading "VIP Day" [level=3] [ref=e123]
+          - paragraph [ref=e124]: The Design Sprint
+          - img "Design sprint flat lay of stickers, cards and a phone on grid paper" [ref=e125]
+          - link "Let’s play" [ref=e126] [cursor=pointer]:
+            - /url: "#contact"
+            - text: Let’s play
+            - generic [ref=e127]: →
+    - region "Client testimonials" [ref=e128]:
+      - generic [ref=e130]:
+        - figure [ref=e131]:
+          - generic [ref=e132]:
+            - blockquote [ref=e133]: “We came in with a mood board and half an idea. They turned it into a brand our customers now quote back to us.”
+            - generic [ref=e134]: — Maya Okonkwo, Salt & Sorrel
+          - img "Salt & Sorrel pantry packaging on a kitchen counter" [ref=e135]
+        - figure [ref=e136]:
+          - generic [ref=e137]:
+            - blockquote [ref=e138]: “Launch week did three times what we planned for. Half of that was the packaging — people bought it for the label.”
+            - generic [ref=e139]: — Daniel Reyes, Halfmoon Goods
+          - img "Halfmoon Goods label-forward packaging lined up on a shelf" [ref=e140]
+        - figure [ref=e141]:
+          - generic [ref=e142]:
+            - blockquote [ref=e143]: “I’ve worked with four studios. This is the first one that didn’t make me explain my own business back to myself.”
+            - generic [ref=e144]: — Tess Lindqvist, Fieldnote
+          - img "Fieldnote stationery and letterpress cards on a desk" [ref=e145]
+      - generic [ref=e146]:
+        - button "Previous testimonial" [ref=e147] [cursor=pointer]: ←
+        - button "Next testimonial" [ref=e148] [cursor=pointer]: →
+    - generic [ref=e150]:
+      - generic [ref=e151]:
+        - generic [ref=e152]:
+          - paragraph [ref=e153]: Projects I’ve been crushing on 🔥
+          - heading "This could be your brand, but you’re playing" [level=2] [ref=e154]:
+            - text: This could be your brand, but you’re playing
+            - generic [ref=e155]: 👀
+        - link "Browse the work" [ref=e156] [cursor=pointer]:
+          - /url: "#work"
+          - text: Browse the work
+          - generic [ref=e157]: 📁
+          - generic [ref=e158]: →
+      - generic [ref=e159]:
+        - link "Featured! Salt & Sorrel brand and packaging project Salt & Sorrel Brand + Packaging" [ref=e160] [cursor=pointer]:
+          - /url: "#work"
+          - generic [ref=e161]: Featured!
+          - img "Salt & Sorrel brand and packaging project" [ref=e162]
+          - heading "Salt & Sorrel" [level=3] [ref=e163]
+          - paragraph [ref=e164]: Brand + Packaging
+        - link "Featured! Halfmoon Goods brand and web project Halfmoon Goods Brand + Web" [ref=e165] [cursor=pointer]:
+          - /url: "#work"
+          - generic [ref=e166]: Featured!
+          - img "Halfmoon Goods brand and web project" [ref=e167]
+          - heading "Halfmoon Goods" [level=3] [ref=e168]
+          - paragraph [ref=e169]: Brand + Web
+        - link [ref=e170] [cursor=pointer]:
+          - /url: "#work"
+          - img "Fieldnote identity project" [ref=e171]
+          - heading "Fieldnote" [level=3] [ref=e172]
+          - paragraph [ref=e173]: Identity
+        - link "New! Copper Hour brand and collateral project Copper Hour Brand + Collateral" [ref=e174] [cursor=pointer]:
+          - /url: "#work"
+          - generic [ref=e175]: New!
+          - img "Copper Hour brand and collateral project" [ref=e176]
+          - heading "Copper Hour" [level=3] [ref=e177]
+          - paragraph [ref=e178]: Brand + Collateral
+        - link [ref=e179] [cursor=pointer]:
+          - /url: "#work"
+          - img "Marigold Bakehouse brand and signage project" [ref=e180]
+          - heading "Marigold Bakehouse" [level=3] [ref=e181]
+          - paragraph [ref=e182]: Brand + Signage
+    - generic [ref=e184]:
+      - generic [ref=e185]: Let’s make something loud ✷ Let’s make something loud ✷ Let’s make something loud ✷
+      - generic [ref=e186]: Let’s make something loud ✷ Let’s make something loud ✷ Let’s make something loud ✷
+      - generic [ref=e187]: Let’s make something loud ✷ Let’s make something loud ✷ Let’s make something loud ✷
+      - generic [ref=e188]: Let’s make something loud ✷ Let’s make something loud ✷ Let’s make something loud ✷
+    - generic [ref=e191]:
+      - generic [ref=e192]: Join 240+ students in Brand School ⛺
+      - generic [ref=e193]:
+        - generic [ref=e194]:
+          - generic [ref=e195]: ✷
+          - generic [ref=e196]: ☺
+          - heading "Learn Brand Design the Fun Way" [level=2] [ref=e197]
+          - paragraph [ref=e198]:
+            - text: with the course for people who
+            - emphasis [ref=e199]: "*hate*"
+            - text: online courses
+          - paragraph [ref=e200]: Brand School is the hands-on course I wanted when I started out. Think design school’s cheaper, faster cousin — minus the loans, the critique panels and the 8am lectures. Everything you need to brand like a professional, in one beginner-friendly run.
+          - link "Explore the course" [ref=e201] [cursor=pointer]:
+            - /url: "#journal"
+            - text: Explore the course
+            - generic [ref=e202]: →
+        - generic [ref=e203]:
+          - 'img "Brand School course workspace: laptop, handouts and swatches" [ref=e204]'
+          - paragraph [ref=e205]: 4 modules + bonus web,pricing & client modules
+          - paragraph [ref=e206]: Live monthly crits +unlimited feedback
+          - paragraph [ref=e207]: Real briefs withpersonal feedback
+    - generic [ref=e209]:
+      - paragraph [ref=e210]: The Journal 🧃
+      - heading "Branding advice worth the bookmark" [level=2] [ref=e211]
+      - generic [ref=e212]:
+        - article [ref=e213]:
+          - img "Priya sitting with a phone, thinking through a client conversation" [ref=e214]
+          - generic [ref=e215]: For creatives
+          - heading "How to hold a boundary with a client without losing the client" [level=3] [ref=e216]
+          - separator [ref=e217]
+          - paragraph [ref=e218]: Scripts for the four conversations everyone dreads
+        - article [ref=e219]:
+          - img "A moodboard being arranged from swatches and paper samples" [ref=e220]
+          - generic [ref=e221]: For clients
+          - heading "What actually happens during a branding project" [level=3] [ref=e222]
+          - separator [ref=e223]
+          - paragraph [ref=e224]: A week-by-week guide, no jargon
+        - article [ref=e225]:
+          - img "A small-business owner working at a laptop in her shop" [ref=e226]
+          - generic [ref=e227]: For clients
+          - generic [ref=e228]: Business
+          - heading "Seven signs your business has outgrown its branding" [level=3] [ref=e229]
+          - separator [ref=e230]
+          - paragraph [ref=e231]: And how to fix it without starting over
+    - generic [ref=e233]:
+      - generic [ref=e234]:
+        - paragraph [ref=e235]: The Podcast 🎙
+        - heading "Field notes from a self-taught designer" [level=2] [ref=e236]
+        - paragraph [ref=e237]: Thirty minutes a week on pricing, difficult feedback, creative burnout and the parts of running a studio nobody posts about. New episodes every Tuesday.
+        - link "Listen in" [ref=e238] [cursor=pointer]:
+          - /url: "#journal"
+          - text: Listen in
+          - generic [ref=e239]: →
+      - generic [ref=e240]:
+        - 'img "Field Notes podcast cover: a vintage ribbon microphone on coral" [ref=e241]'
+        - button "Play latest episode" [ref=e242] [cursor=pointer]: ▶
+    - generic [ref=e244]:
+      - paragraph [ref=e245]: The Shop 🛍
+      - heading "Templates & tools for creatives" [level=2] [ref=e246]
+      - generic [ref=e247]:
+        - link [ref=e248] [cursor=pointer]:
+          - /url: "#journal"
+          - img "Studio HQ template bundle shown on a laptop and tablet" [ref=e249]
+          - heading "Studio HQ Template Bundle" [level=3] [ref=e250]
+          - paragraph [ref=e251]: $64
+        - link [ref=e252] [cursor=pointer]:
+          - /url: "#journal"
+          - img "Brand guidelines template shown as an open booklet" [ref=e253]
+          - heading "Brand Guidelines Template" [level=3] [ref=e254]
+          - paragraph [ref=e255]: $38
+        - link [ref=e256] [cursor=pointer]:
+          - /url: "#journal"
+          - img "Client proposal kit shown as a printed document" [ref=e257]
+          - heading "Client Proposal Kit" [level=3] [ref=e258]
+          - paragraph [ref=e259]: $29
+        - link [ref=e260] [cursor=pointer]:
+          - /url: "#journal"
+          - img "Carousel pack shown across three phone screens" [ref=e261]
+          - heading "Carousel Pack — 40 Slides" [level=3] [ref=e262]
+          - paragraph [ref=e263]: $22
+    - generic [ref=e265]:
+      - generic [ref=e266]: ✽
+      - heading "So — shall we make it loud?" [level=2] [ref=e267]: So — shall we make it loud? 🤠
+      - paragraph [ref=e268]: If you’re ready to build the brand you keep describing to people at parties, let’s get it out of your head and onto a shelf. Tell me what you’re making.
+      - link "Say less, let’s go" [ref=e269] [cursor=pointer]:
+        - /url: "#contact"
+        - text: Say less, let’s go
+        - generic [ref=e270]: 👀
+        - generic [ref=e271]: →
+  - contentinfo [ref=e272]:
+    - generic [ref=e273]:
+      - generic [ref=e274]:
+        - heading "For Clients" [level=3] [ref=e275]
+        - link "Work with me 🤩" [ref=e276] [cursor=pointer]:
+          - /url: "#contact"
+        - link "Services 🖍" [ref=e277] [cursor=pointer]:
+          - /url: "#services"
+        - link "Portfolio 📁" [ref=e278] [cursor=pointer]:
+          - /url: "#work"
+        - link "About 💐" [ref=e279] [cursor=pointer]:
+          - /url: "#about"
+      - generic [ref=e280]:
+        - heading "For Creatives" [level=3] [ref=e281]
+        - link "Resource shop 🛍" [ref=e282] [cursor=pointer]:
+          - /url: "#journal"
+        - link "Brand School ⛺" [ref=e283] [cursor=pointer]:
+          - /url: "#journal"
+        - link "The journal 🧃" [ref=e284] [cursor=pointer]:
+          - /url: "#journal"
+        - link "Mentoring 🤝" [ref=e285] [cursor=pointer]:
+          - /url: "#journal"
+        - link "The podcast 🎙" [ref=e286] [cursor=pointer]:
+          - /url: "#journal"
+      - generic [ref=e287]:
+        - heading "Important Stuff" [level=3] [ref=e288]
+        - link "Partnerships 📮" [ref=e289] [cursor=pointer]:
+          - /url: "#contact"
+        - link "Contact 💬" [ref=e290] [cursor=pointer]:
+          - /url: "#contact"
+        - link "Privacy policy 🔓" [ref=e291] [cursor=pointer]:
+          - /url: "#contact"
+      - generic [ref=e292]:
+        - heading "Quick Links" [level=3] [ref=e293]
+        - link "Discount codes 🖍" [ref=e294] [cursor=pointer]:
+          - /url: "#journal"
+        - link "Freebies 💸" [ref=e295] [cursor=pointer]:
+          - /url: "#journal"
+        - link "Availability 🗓" [ref=e296] [cursor=pointer]:
+          - /url: "#contact"
+      - generic [ref=e297]:
+        - heading "Join the Newsletter" [level=3] [ref=e298]
+        - paragraph [ref=e299]: Read by 5,200 designers and founders. We won’t sell your email, obviously.
+        - generic [ref=e300]: Email address
+        - textbox "Email address" [ref=e301]:
+          - /placeholder: EMAIL ADDRESS
+        - button "Join" [ref=e302] [cursor=pointer]:
+          - text: Join
+          - generic [ref=e303]: →
+    - generic [ref=e304]:
+      - generic [ref=e305]: lemondrop
+      - paragraph [ref=e306]: © 2026 Lemondrop Studio. Made somewhere warm.

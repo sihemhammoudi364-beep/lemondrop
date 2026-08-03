@@ -1,0 +1,134 @@
+[
+  {
+    "id": "01-hero-portrait",
+    "ratio": "3:4",
+    "section": "Hero — 'Bold Little Brands Made to Be Loved'",
+    "prompt": "Editorial studio photograph of a woman in her late twenties, a graphic designer, standing three-quarter turned against a plain seamless warm putty-grey paper backdrop. Simple white ribbed tank top and light blue jeans, holding a closed laptop against her hip, relaxed and mid-gesture, glancing off camera with a small natural half-smile. Soft large-softbox key light from the upper left, gentle natural falloff shadow on the backdrop behind her. Shot on 35mm film, slightly overexposed warm exposure, fine grain, shallow depth of field, muted palette of cream, bone and warm grey. Framed from the knees up, centred with generous empty margin on all sides. Candid editorial fashion photography, playful but premium, never corporate stock. No text, no logos, no watermarks."
+  },
+  {
+    "id": "02-about-portrait",
+    "ratio": "4:5",
+    "section": "About — 'Making brands that are impossible to scroll past since 2018'",
+    "prompt": "Candid editorial photograph of a woman in her late twenties, a self-taught brand designer, standing against a warm neutral bone-coloured wall in soft daylight, laughing and looking down and away from camera, one hand tucking hair behind her ear. White sleeveless top, relaxed denim. Soft window light from the left, natural falloff shadow. Shot on 35mm film, slightly overexposed, fine grain, shallow depth of field, warm cream and putty tones. Three-quarter body framing with generous headroom and empty margin around her. Unposed documentary feel, playful but premium, never corporate stock. No text, no logos, no watermarks."
+  },
+  {
+    "id": "03-svc-branding",
+    "ratio": "4:3",
+    "section": "Services card 1 — Branding, 'The Week-Long Brand'",
+    "prompt": "Top-down flat-lay photograph of a brand identity kit fanned out across warm cream paper: stacked business cards, a folded colour-swatch chip strip, a small type-specimen booklet, a sheet of die-cut stickers and a folded fabric label. Palette of coral orange, soft lavender, chartreuse and cream against the warm paper. Soft even daylight from above with gentle contact shadows. Shot on 35mm film, slightly overexposed, fine grain, crisp but soft focus. Objects arranged loosely off-centre with generous empty paper margin around the whole group. Printed matter shows abstract blocked-out layout shapes and colour fields rather than readable lettering. Editorial product still life, playful but premium. No readable text, no logos, no watermarks."
+  },
+  {
+    "id": "04-svc-bundle",
+    "ratio": "4:3",
+    "section": "Services card 2 — Brand, Web & Collateral, 'The Full Takeover'",
+    "prompt": "Editorial still life photograph of a small cluster of branded packaging in shallow three-quarter perspective on a warm cream surface: two rigid gift boxes, a cylindrical tube, a folded shopping bag, and an open laptop behind them displaying an abstract blocked-out website layout of colour fields. Palette of coral orange, deep maroon, cream and soft pink. Soft large-softbox daylight from the upper right, gentle contact shadows. Shot on 35mm film, slightly overexposed, fine grain, shallow depth of field. Group centred with generous empty margin all around. Packaging surfaces show abstract shapes and colour blocks rather than readable lettering. Playful but premium product photography, never corporate stock. No readable text, no logos, no watermarks."
+  },
+  {
+    "id": "05-svc-vipday",
+    "ratio": "4:3",
+    "section": "Services card 3 — VIP Day, 'The Design Sprint'",
+    "prompt": "Top-down flat-lay photograph of a rapid design-sprint spread on pale blue grid graph paper: a sheet of die-cut stickers, scattered small printed cards, a colour swatch fan, a chunky marker pen, and a phone lying flat showing an abstract blocked-out app layout of colour fields. Palette of cornflower blue, soft pink, chartreuse and cream. Soft even daylight from above with light contact shadows. Shot on 35mm film, slightly overexposed, fine grain. Arranged loosely with generous empty margin around the group. All printed surfaces show abstract shapes and colour blocks rather than readable lettering. Playful editorial still life. No readable text, no logos, no watermarks."
+  },
+  {
+    "id": "06-quote-salt",
+    "ratio": "1:1",
+    "section": "Testimonial 1 — Maya Okonkwo, Salt & Sorrel (pantry brand)",
+    "prompt": "Editorial product photograph of a small-batch pantry brand in situ on a warm wooden kitchen counter: a squat ceramic salt cellar, a paper-wrapped seasoning tin and a small glass jar of dried green herbs, with a folded linen cloth. Warm afternoon window light raking from the right, soft natural shadows, a plain bone-coloured wall behind. Palette of olive green, chartreuse, cream and warm wood. Shot on 35mm film, slightly overexposed, fine grain, shallow depth of field. Subject grouped to the LEFT of frame with generous empty space on the right. Labels show abstract colour bands rather than readable lettering. Warm lived-in editorial feel, never corporate stock. No readable text, no logos, no watermarks."
+  },
+  {
+    "id": "07-quote-halfmoon",
+    "ratio": "1:1",
+    "section": "Testimonial 2 — Daniel Reyes, Halfmoon Goods ('bought it for the label')",
+    "prompt": "Editorial product photograph of label-forward packaging on a pale shelf: three tall cylindrical tins and a folded carton standing in a row, each wrapped in bold colour-blocked paper labels. Warm soft daylight from the left, gentle natural shadows, plain warm bone wall behind. Palette of coral orange, deep maroon, cream and soft pink. Shot on 35mm film, slightly overexposed, fine grain, shallow depth of field. Products grouped to the LEFT of frame with generous empty space on the right. Labels show abstract geometric colour bands and shapes rather than readable lettering. Playful but premium retail still life. No readable text, no logos, no watermarks."
+  },
+  {
+    "id": "08-quote-fieldnote",
+    "ratio": "1:1",
+    "section": "Testimonial 3 — Tess Lindqvist, Fieldnote (identity/stationery)",
+    "prompt": "Editorial still life photograph of stationery collateral spread on a warm cream desk: an open softcover notebook, a stack of letterpress cards, a folded compliments slip and a slim brass pen. Soft daylight from the upper left, delicate contact shadows, plain putty-grey surface. Palette of bone, cream, soft lavender and a single coral accent. Shot on 35mm film, slightly overexposed, fine grain, shallow depth of field. Objects arranged to the LEFT of frame with generous empty space on the right. Printed matter shows abstract blocked-out layout shapes rather than readable lettering. Quiet premium editorial feel. No readable text, no logos, no watermarks."
+  },
+  {
+    "id": "09-work-salt",
+    "ratio": "4:5",
+    "section": "Portfolio — Salt & Sorrel, Brand + Packaging (olive/chartreuse)",
+    "prompt": "Brand-forward editorial still life photograph, dominant olive green and chartreuse palette. A group of pantry packaging — a paper-wrapped tin, a small ceramic pot and a folded pouch — arranged on a warm cream paper surface against a plain chartreuse backdrop. Soft studio daylight from above left, gentle contact shadows. Shot on 35mm film, slightly overexposed, fine grain, shallow depth of field. Composition centred with generous empty margin, vertical portrait framing. Packaging shows abstract colour bands rather than readable lettering. Playful but premium project cover shot. No readable text, no logos, no watermarks."
+  },
+  {
+    "id": "10-work-halfmoon",
+    "ratio": "4:5",
+    "section": "Portfolio — Halfmoon Goods, Brand + Web (cornflower blue)",
+    "prompt": "Brand-forward editorial still life photograph, dominant cornflower blue palette. An open laptop displaying an abstract blocked-out website layout of colour fields, angled beside two small branded cartons on a warm cream surface against a plain cornflower blue backdrop. Soft studio daylight from the upper right, gentle contact shadows. Shot on 35mm film, slightly overexposed, fine grain, shallow depth of field. Composition centred with generous empty margin, vertical portrait framing. All surfaces show abstract shapes and colour blocks rather than readable lettering. Playful but premium project cover shot. No readable text, no logos, no watermarks."
+  },
+  {
+    "id": "11-work-fieldnote",
+    "ratio": "4:5",
+    "section": "Portfolio — Fieldnote, Identity (bone/cream)",
+    "prompt": "Brand-forward editorial still life photograph, dominant bone and cream palette with one deep maroon accent. A fanned stack of letterpress identity cards, a folded booklet and a paper swatch strip arranged on a warm bone paper surface against a plain cream backdrop. Soft studio daylight from above left, delicate contact shadows. Shot on 35mm film, slightly overexposed, fine grain, shallow depth of field. Composition centred with generous empty margin, vertical portrait framing. Printed matter shows abstract blocked-out layout shapes rather than readable lettering. Quiet premium project cover shot. No readable text, no logos, no watermarks."
+  },
+  {
+    "id": "12-work-copper",
+    "ratio": "4:5",
+    "section": "Portfolio — Copper Hour, Brand + Collateral (coral/terracotta)",
+    "prompt": "Brand-forward editorial still life photograph, dominant coral orange and terracotta palette. A folded shopping bag, a stack of printed cards and a wrapped candle vessel arranged on a warm cream surface against a plain coral backdrop. Soft studio daylight from the upper left, gentle contact shadows. Shot on 35mm film, slightly overexposed, fine grain, shallow depth of field. Composition centred with generous empty margin, vertical portrait framing. All printed surfaces show abstract shapes and colour blocks rather than readable lettering. Playful but premium project cover shot. No readable text, no logos, no watermarks."
+  },
+  {
+    "id": "13-work-marigold",
+    "ratio": "4:5",
+    "section": "Portfolio — Marigold Bakehouse, Brand + Signage (yellow/pink)",
+    "prompt": "Brand-forward editorial still life photograph, dominant warm yellow and soft pink palette. A bakery paper bag, a wrapped pastry box and a small painted enamel sign propped upright, arranged on a warm cream surface against a plain butter-yellow backdrop. Soft studio daylight from above right, gentle contact shadows. Shot on 35mm film, slightly overexposed, fine grain, shallow depth of field. Composition centred with generous empty margin, vertical portrait framing. Signage and packaging show abstract shapes and colour blocks rather than readable lettering. Playful but premium project cover shot. No readable text, no logos, no watermarks."
+  },
+  {
+    "id": "14-course-collage",
+    "ratio": "4:3",
+    "section": "Course — 'Learn Brand Design the Fun Way' (Brand School)",
+    "prompt": "Overhead editorial photograph of an online design course workspace on a warm cream desk: an open laptop showing an abstract blocked-out video-call grid of soft colour tiles, a printed slide handout, an open notebook with loose pencil marks, a colour swatch fan and a phone, layered with slight overlap and casual rotation. Palette of cornflower blue, coral, chartreuse and cream. Soft even daylight from above with gentle contact shadows. Shot on 35mm film, slightly overexposed, fine grain. Arranged as a loose cluster with generous empty desk margin around it. All screens and printed matter show abstract layout shapes and colour fields rather than readable lettering. Playful but premium. No readable text, no logos, no watermarks."
+  },
+  {
+    "id": "15-journal-boundaries",
+    "ratio": "3:2",
+    "section": "Journal 1 — 'How to hold a boundary with a client without losing the client'",
+    "prompt": "Candid editorial lifestyle photograph of a young designer sitting sideways in a wire-frame chair beside a warm bone wall, holding a phone loosely and looking down thoughtfully away from camera, one leg tucked up. White top, relaxed denim. Soft daylight from the left, gentle natural shadow on the wall. Shot on 35mm film, slightly overexposed, fine grain, shallow depth of field, muted warm palette of cream, bone and putty. Subject placed off-centre with generous empty wall space beside her. Quiet documentary mood, playful but premium, never corporate stock. No text, no logos, no watermarks."
+  },
+  {
+    "id": "16-journal-process",
+    "ratio": "3:2",
+    "section": "Journal 2 — 'What actually happens during a branding project'",
+    "prompt": "Candid overhead editorial photograph of a moodboard being arranged on a warm cream table: loose printed colour swatches, torn paper scraps, fabric samples and a few photographic prints being laid out, with one hand entering the frame from the edge to place a swatch. Palette of coral, lavender, chartreuse and cream. Soft even daylight from above, gentle contact shadows. Shot on 35mm film, slightly overexposed, fine grain. Materials spread loosely with generous empty table margin around them. Printed matter shows abstract colour fields rather than readable lettering. Warm in-progress studio feel. No readable text, no logos, no watermarks."
+  },
+  {
+    "id": "17-journal-refresh",
+    "ratio": "3:2",
+    "section": "Journal 3 — 'Seven signs your business has outgrown its branding'",
+    "prompt": "Candid editorial lifestyle photograph of a small-business owner in her thirties leaning over a counter in her shop, working at an open laptop, seen from a low three-quarter angle with her face turned down toward the screen. Warm bone walls, a shelf of plain unlabelled packaging softly out of focus behind her. Warm afternoon daylight from the right, soft natural shadows. Shot on 35mm film, slightly overexposed, fine grain, shallow depth of field, muted warm palette. Subject off-centre with generous empty space beside her. Documentary retail feel, never corporate stock. No text, no logos, no watermarks."
+  },
+  {
+    "id": "18-podcast-cover",
+    "ratio": "1:1",
+    "section": "Podcast — 'Field notes from a self-taught designer' (play button overlays centre)",
+    "prompt": "Bold graphic editorial photograph of a vintage ribbon microphone standing against a flat deep coral orange background, shot straight on with soft even studio light and a gentle drop shadow. The microphone is positioned LOW in the lower third of the frame, leaving the entire upper and central area as clean empty flat colour. Palette of coral orange, deep maroon and cream. Shot on 35mm film, slightly overexposed, fine grain. Album-cover composition, playful but premium, strong flat colour field. No text, no logos, no watermarks, no lettering of any kind."
+  },
+  {
+    "id": "19-shop-studiohq",
+    "ratio": "1:1",
+    "section": "Shop — Studio HQ Template Bundle (lavender)",
+    "prompt": "Editorial product mockup photograph on a flat soft lavender background: a laptop and a tablet angled side by side showing abstract blocked-out dashboard layouts of pale colour fields, with a small printed booklet leaning against them. Soft even studio light from above, gentle contact shadows. Palette of soft lavender, cream and deep maroon accents. Shot on 35mm film, slightly overexposed, fine grain. Objects centred with generous empty lavender margin all around. Screens and print show abstract layout shapes and colour blocks rather than readable lettering. Clean playful product shot. No readable text, no logos, no watermarks."
+  },
+  {
+    "id": "20-shop-guidelines",
+    "ratio": "1:1",
+    "section": "Shop — Brand Guidelines Template (chartreuse)",
+    "prompt": "Editorial product mockup photograph on a flat chartreuse background: an open landscape booklet lying flat with abstract blocked-out spread layouts of colour fields, a second closed booklet stacked beside it, and a loose colour swatch strip. Soft even studio light from above, gentle contact shadows. Palette of chartreuse, cream and deep maroon accents. Shot on 35mm film, slightly overexposed, fine grain. Objects centred with generous empty chartreuse margin all around. Printed spreads show abstract layout shapes and colour blocks rather than readable lettering. Clean playful product shot. No readable text, no logos, no watermarks."
+  },
+  {
+    "id": "21-shop-proposal",
+    "ratio": "1:1",
+    "section": "Shop — Client Proposal Kit (pink)",
+    "prompt": "Editorial product mockup photograph on a flat soft pink background: a slim stapled proposal document standing propped up, with two loose printed sheets fanned in front of it showing abstract blocked-out page layouts of colour fields. Soft even studio light from above left, gentle contact shadows. Palette of soft pink, cream and deep maroon accents. Shot on 35mm film, slightly overexposed, fine grain. Objects centred with generous empty pink margin all around. Printed matter shows abstract layout shapes rather than readable lettering. Clean playful product shot. No readable text, no logos, no watermarks."
+  },
+  {
+    "id": "22-shop-carousel",
+    "ratio": "1:1",
+    "section": "Shop — Carousel Pack, 40 Slides (cornflower)",
+    "prompt": "Editorial product mockup photograph on a flat cornflower blue background: three phones standing in a slightly overlapping row, each screen showing a different abstract blocked-out social carousel layout of bold colour fields and simple shapes. Soft even studio light from above, gentle contact shadows. Palette of cornflower blue, cream, coral and deep maroon accents. Shot on 35mm film, slightly overexposed, fine grain. Phones centred with generous empty blue margin all around. Screens show abstract shapes and colour blocks rather than readable lettering. Clean playful product shot. No readable text, no logos, no watermarks."
+  }
+]
